@@ -23,7 +23,7 @@ I build Flutter apps that ship to real users, and I wire AI into them where it a
 | **[Football AI Analyst](https://github.com/ahmedmostafa147/football-ai-analyst)** · [live](https://football-ai-analyst-v1.streamlit.app) | Pre-match analysis: 12k+ real matches → SQL + RAG → prediction model → LLM analyst → fact-checking agent. English & Arabic reports | Python · LLM agents · RAG · Streamlit |
 | **[Radar](https://github.com/ahmedmostafa147/Radar)** · [site](https://radar-one-phi.vercel.app) | Trade journal for the Egyptian Exchange: risk-based position sizing, performance analytics, reads a trade idea from a screenshot | Flutter · Firebase · Gemini |
 | **[EGX Marsad](https://github.com/ahmedmostafa147/egx)** · [live](https://egx-marsad.vercel.app) | Daily EGX screener: scores every stock and gives entry, stop, targets and historical hit odds | Python · Data |
-| **[Athar](https://ahmedmostafa147.github.io/athar-web/)** | Daily Islamic companion app with a full Mushaf, Arabic RTL | Flutter |
+| **[Athar](https://github.com/ahmedmostafa147/athar-showcase)** · [site](https://ahmedmostafa147.github.io/athar-web/) | Daily Islamic companion app with a full Mushaf, Arabic RTL | Flutter |
 | **[YouTube Studio](https://github.com/ahmedmostafa147/youtube-studio)** | Free local alternative to vidIQ / TubeBuddy: keywords, SEO checks, competitor outliers | Python |
 | **[Whiteboard Lesson](https://github.com/ahmedmostafa147/whiteboard-lesson)** | Claude skill that turns a textbook page into a narrated Arabic whiteboard video | AI · Video |
 

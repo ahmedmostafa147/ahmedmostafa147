@@ -18,14 +18,17 @@ I build Flutter apps that ship to real users, and I wire AI into them where it a
 
 ### Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Football AI Analyst](https://github.com/ahmedmostafa147/football-ai-analyst)** · [live](https://football-ai-analyst-v1.streamlit.app) | Pre-match analysis: 12k+ real matches → SQL + RAG → prediction model → LLM analyst → fact-checking agent. English & Arabic reports | Python · LLM agents · RAG · Streamlit |
-| **[Radar](https://github.com/ahmedmostafa147/Radar)** · [site](https://radar-one-phi.vercel.app) | Trade journal for the Egyptian Exchange: risk-based position sizing, performance analytics, reads a trade idea from a screenshot | Flutter · Firebase · Gemini |
-| **[EGX Marsad](https://github.com/ahmedmostafa147/egx)** · [live](https://egx-marsad.vercel.app) | Daily EGX screener: scores every stock and gives entry, stop, targets and historical hit odds | Python · Data |
-| **[Athar](https://github.com/ahmedmostafa147/athar-showcase)** · [site](https://ahmedmostafa147.github.io/athar-web/) | Daily Islamic companion app with a full Mushaf, Arabic RTL | Flutter |
-| **[Kashir Market](https://github.com/ahmedmostafa147/kashir-market-showcase)** | Offline point-of-sale app for small shops in Egypt: barcode selling, stock, customer credit book, reports | Flutter · Riverpod · SQLite · Supabase |
-| **[YouTube Studio](https://github.com/ahmedmostafa147/youtube-studio)** | Free local alternative to vidIQ / TubeBuddy: keywords, SEO checks, competitor outliers | Python |
-| **[Whiteboard Lesson](https://github.com/ahmedmostafa147/whiteboard-lesson)** | Claude skill that turns a textbook page into a narrated Arabic whiteboard video | AI · Video |
+<!-- projects:start -->
+<p align="center">
+  <a href="https://github.com/ahmedmostafa147/athar-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/athar-showcase/main/docs/banner.jpg" width="49%" alt="Athar"></a>
+  <a href="https://github.com/ahmedmostafa147/kashir-market-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/kashir-market-showcase/main/docs/banner.jpg" width="49%" alt="Kashir Market"></a>
+  <a href="https://github.com/ahmedmostafa147/football-ai-analyst"><img src="https://raw.githubusercontent.com/ahmedmostafa147/football-ai-analyst/main/docs/banner.jpg" width="49%" alt="Football AI Analyst"></a>
+  <a href="https://github.com/ahmedmostafa147/Radar"><img src="https://raw.githubusercontent.com/ahmedmostafa147/Radar/main/docs/banner.jpg" width="49%" alt="Radar"></a>
+  <a href="https://github.com/ahmedmostafa147/egx"><img src="https://raw.githubusercontent.com/ahmedmostafa147/egx/master/docs/banner.jpg" width="49%" alt="EGX Marsad"></a>
+  <a href="https://github.com/ahmedmostafa147/promptscore"><img src="https://raw.githubusercontent.com/ahmedmostafa147/promptscore/main/docs/banner.jpg" width="49%" alt="PromptScore"></a>
+  <a href="https://github.com/ahmedmostafa147/youtube-studio"><img src="https://raw.githubusercontent.com/ahmedmostafa147/youtube-studio/main/docs/banner.jpg" width="49%" alt="YouTube Studio"></a>
+  <a href="https://github.com/ahmedmostafa147/whiteboard-lesson"><img src="https://raw.githubusercontent.com/ahmedmostafa147/whiteboard-lesson/main/docs/banner.jpg" width="49%" alt="Whiteboard Lesson"></a>
+</p>
+<!-- projects:end -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=100&section=footer" width="100%"/>

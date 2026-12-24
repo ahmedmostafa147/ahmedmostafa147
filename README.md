@@ -24,6 +24,7 @@ I build Flutter apps that ship to real users, and I wire AI into them where it a
 | **[Radar](https://github.com/ahmedmostafa147/Radar)** · [site](https://radar-one-phi.vercel.app) | Trade journal for the Egyptian Exchange: risk-based position sizing, performance analytics, reads a trade idea from a screenshot | Flutter · Firebase · Gemini |
 | **[EGX Marsad](https://github.com/ahmedmostafa147/egx)** · [live](https://egx-marsad.vercel.app) | Daily EGX screener: scores every stock and gives entry, stop, targets and historical hit odds | Python · Data |
 | **[Athar](https://github.com/ahmedmostafa147/athar-showcase)** · [site](https://ahmedmostafa147.github.io/athar-web/) | Daily Islamic companion app with a full Mushaf, Arabic RTL | Flutter |
+| **[Kashir Market](https://github.com/ahmedmostafa147/kashir-market-showcase)** | Offline point-of-sale app for small shops in Egypt: barcode selling, stock, customer credit book, reports | Flutter · Riverpod · SQLite · Supabase |
 | **[YouTube Studio](https://github.com/ahmedmostafa147/youtube-studio)** | Free local alternative to vidIQ / TubeBuddy: keywords, SEO checks, competitor outliers | Python |
 | **[Whiteboard Lesson](https://github.com/ahmedmostafa147/whiteboard-lesson)** | Claude skill that turns a textbook page into a narrated Arabic whiteboard video | AI · Video |
 

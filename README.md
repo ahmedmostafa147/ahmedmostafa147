@@ -22,10 +22,14 @@ I build Flutter apps that ship to real users, and I wire AI into them where it a
 <p align="center">
   <a href="https://github.com/ahmedmostafa147/athar-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/athar-showcase/main/docs/banner.jpg" width="49%" alt="Athar"></a>
   <a href="https://github.com/ahmedmostafa147/kashir-market-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/kashir-market-showcase/main/docs/banner.jpg" width="49%" alt="Kashir Market"></a>
+  <a href="https://github.com/ahmedmostafa147/say-note-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/say-note-showcase/main/docs/banner.jpg" width="49%" alt="Say Note"></a>
   <a href="https://github.com/ahmedmostafa147/football-ai-analyst"><img src="https://raw.githubusercontent.com/ahmedmostafa147/football-ai-analyst/main/docs/banner.jpg" width="49%" alt="Football AI Analyst"></a>
   <a href="https://github.com/ahmedmostafa147/Radar"><img src="https://raw.githubusercontent.com/ahmedmostafa147/Radar/main/docs/banner.jpg" width="49%" alt="Radar"></a>
+  <a href="https://github.com/ahmedmostafa147/play-swap-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/play-swap-showcase/main/docs/banner.jpg" width="49%" alt="PlaySwap"></a>
+  <a href="https://github.com/ahmedmostafa147/deviq-dentist-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/deviq-dentist-showcase/main/docs/banner.jpg" width="49%" alt="devIQ Dentist"></a>
   <a href="https://github.com/ahmedmostafa147/egx"><img src="https://raw.githubusercontent.com/ahmedmostafa147/egx/master/docs/banner.jpg" width="49%" alt="EGX Marsad"></a>
   <a href="https://github.com/ahmedmostafa147/promptscore"><img src="https://raw.githubusercontent.com/ahmedmostafa147/promptscore/main/docs/banner.jpg" width="49%" alt="PromptScore"></a>
+  <a href="https://github.com/ahmedmostafa147/bella-cosmetics-showcase"><img src="https://raw.githubusercontent.com/ahmedmostafa147/bella-cosmetics-showcase/main/docs/banner.jpg" width="49%" alt="Bella Cosmetics"></a>
   <a href="https://github.com/ahmedmostafa147/youtube-studio"><img src="https://raw.githubusercontent.com/ahmedmostafa147/youtube-studio/main/docs/banner.jpg" width="49%" alt="YouTube Studio"></a>
   <a href="https://github.com/ahmedmostafa147/whiteboard-lesson"><img src="https://raw.githubusercontent.com/ahmedmostafa147/whiteboard-lesson/main/docs/banner.jpg" width="49%" alt="Whiteboard Lesson"></a>
 </p>

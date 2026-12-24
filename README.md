@@ -28,11 +28,4 @@ I build Flutter apps that ship to real users, and I wire AI into them where it a
 | **[YouTube Studio](https://github.com/ahmedmostafa147/youtube-studio)** | Free local alternative to vidIQ / TubeBuddy: keywords, SEO checks, competitor outliers | Python |
 | **[Whiteboard Lesson](https://github.com/ahmedmostafa147/whiteboard-lesson)** | Claude skill that turns a textbook page into a narrated Arabic whiteboard video | AI · Video |
 
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedmostafa147&show_icons=true&hide_border=true&theme=tokyonight&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedmostafa147&layout=compact&hide_border=true&theme=tokyonight"/>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=100&section=footer" width="100%"/>

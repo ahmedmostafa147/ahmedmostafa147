@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=180&section=header&text=Ahmed%20Mostafa&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Flutter%20developer%20building%20AI%20features%20into%20mobile%20apps&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0ea5e9&height=180&section=header&text=Ahmed%20Mustafa&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Flutter%20developer%20building%20AI%20features%20into%20mobile%20apps&descAlignY=58&descSize=16" width="100%"/>
 
 <p align="center">
   <a href="https://ahmed-mustafa-pro.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge" alt="Portfolio"/></a>

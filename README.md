@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://ahmed-mustafa-pro.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/ahmed-mostafa17"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:ahmed14mostafa17@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.youtube.com/@AhmedMustafa-ComputerScience"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://play.google.com/store/apps/details?id=com.ahmedmostafa.athar"><img src="https://img.shields.io/badge/Athar%20on%20Google%20Play-01875f?style=for-the-badge&logo=googleplay&logoColor=white" alt="Athar on Google Play"/></a>
   <img src="https://img.shields.io/badge/Egypt-Remote-0ea5e9?style=for-the-badge"/>
